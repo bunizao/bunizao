@@ -28,19 +28,19 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=127&added=%2B30%2C862&removed=-16%2C132&net=%2B14%2C730&lph=%2B88&theme=dark&exp=1795960858&sig=kf5-KjbUINc1L_Z7Oh-YVt7h-sorwbbRmacwi7qCZ8I">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=127&added=%2B30%2C862&removed=-16%2C132&net=%2B14%2C730&lph=%2B88&theme=light&exp=1795960858&sig=xerAbwYtoZePzgOEp6n9JhBuWU4iGRIgPsmdny87qA0">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=127&added=%2B30%2C862&removed=-16%2C132&net=%2B14%2C730&lph=%2B88&theme=dark&exp=1795960858&sig=kf5-KjbUINc1L_Z7Oh-YVt7h-sorwbbRmacwi7qCZ8I" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=136&added=%2B37%2C137&removed=-22%2C493&net=%2B14%2C644&lph=%2B87&theme=dark&exp=1795989907&sig=664lCQ8QmxOfdA1A64K8iXD_HwMopeqMvuKmmXBaTEQ">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=136&added=%2B37%2C137&removed=-22%2C493&net=%2B14%2C644&lph=%2B87&theme=light&exp=1795989907&sig=V1hspVx-q8Up9R9Stp1k_Fkf0ioi_65FW7JPcvUgPCU">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=136&added=%2B37%2C137&removed=-22%2C493&net=%2B14%2C644&lph=%2B87&theme=dark&exp=1795989907&sig=664lCQ8QmxOfdA1A64K8iXD_HwMopeqMvuKmmXBaTEQ" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(26 PRs)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this.</li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(26 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/douyin-ember">bunizao/douyin-ember</a></strong> — hmm im just a janitor 🧹. better now, or still a mess?</li>
+
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see.</li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
 
