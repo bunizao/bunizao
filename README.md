@@ -28,21 +28,19 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=7&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=dark&exp=1796089964&sig=DjclrAxEKhdKVwvT3QMNM2RbYZ5MdjldqqZ6xLZS7lg">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=7&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=light&exp=1796089964&sig=wfgRlf-gOudcXtG-JGpE1l9H6e9ZcffUK0VW_ytRmAk">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=7&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=dark&exp=1796089964&sig=DjclrAxEKhdKVwvT3QMNM2RbYZ5MdjldqqZ6xLZS7lg" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=6&commits=184&added=%2B107%2C935&removed=-45%2C107&net=%2B62%2C828&lph=%2B374&theme=dark&exp=1796143502&sig=mlZ0A9GYg0ejE7AawpSJ8KMGFLrpD--MkjqKBzmO4OE">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=6&commits=184&added=%2B107%2C935&removed=-45%2C107&net=%2B62%2C828&lph=%2B374&theme=light&exp=1796143502&sig=Z02ZV_sl4M-f0meQNBqJQxzlo5Y6RXgfqa5sffBWIcQ">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=6&commits=184&added=%2B107%2C935&removed=-45%2C107&net=%2B62%2C828&lph=%2B374&theme=dark&exp=1796143502&sig=mlZ0A9GYg0ejE7AawpSJ8KMGFLrpD--MkjqKBzmO4OE" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(25 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(31 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/douyin-ember">bunizao/douyin-ember</a></strong> — hmm im just a janitor 🧹. better now, or still a mess?</li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session.</li>
-
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am.</li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(2 PRs)</em></li>
 
