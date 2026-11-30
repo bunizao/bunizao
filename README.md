@@ -28,27 +28,25 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=dark&exp=1796063900&sig=LKkDrMD66QoV0MB8Mpu-bcWoOx6ANZfmiNo5zSS2uFI">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=light&exp=1796063900&sig=Hbnk-M1x73-I5ndbeJ_OoZrsuajRzrKueYz4QyRHq6s">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=8&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=dark&exp=1796063900&sig=LKkDrMD66QoV0MB8Mpu-bcWoOx6ANZfmiNo5zSS2uFI" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=7&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=dark&exp=1796089964&sig=DjclrAxEKhdKVwvT3QMNM2RbYZ5MdjldqqZ6xLZS7lg">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=7&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=light&exp=1796089964&sig=wfgRlf-gOudcXtG-JGpE1l9H6e9ZcffUK0VW_ytRmAk">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=7&commits=150&added=%2B50%2C494&removed=-25%2C001&net=%2B25%2C493&lph=%2B152&theme=dark&exp=1796089964&sig=DjclrAxEKhdKVwvT3QMNM2RbYZ5MdjldqqZ6xLZS7lg" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(25 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(25 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/douyin-ember">bunizao/douyin-ember</a></strong> — hmm im just a janitor 🧹. better now, or still a mess?</li>
 
-  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(1 PR)</em></li>
+  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session.</li>
 
   <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am.</li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/Attegi">bunizao/Attegi</a></strong> — Attegi is an elegant and dynamic Ghost theme, with a modern design, deep support for Ghost, and specially optimized for mobile devices. <em>(1 PR)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(1 PR)</em></li>
 </ul>
