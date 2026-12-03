@@ -28,18 +28,32 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=3&commits=181&added=%2B128%2C159&removed=-63%2C144&net=%2B65%2C015&lph=%2B387&theme=dark&exp=1796284075&sig=ve3yrLC4AHGEUaJYnceAdDFPu8mE5TSygEFI6_p3rvA">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=3&commits=181&added=%2B128%2C159&removed=-63%2C144&net=%2B65%2C015&lph=%2B387&theme=light&exp=1796284075&sig=-kDw8JccFWtDBg2oQsmduGoV3qkezmdbaX39sffSKZc">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=3&commits=181&added=%2B128%2C159&removed=-63%2C144&net=%2B65%2C015&lph=%2B387&theme=dark&exp=1796284075&sig=ve3yrLC4AHGEUaJYnceAdDFPu8mE5TSygEFI6_p3rvA" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=227&added=%2B157%2C760&removed=-63%2C789&net=%2B93%2C971&lph=%2B559&theme=dark&exp=1796387207&sig=-bnkt0sG7aNwajJbopLlQdu9l4QP0eBjb-ScJJc0ceE">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=227&added=%2B157%2C760&removed=-63%2C789&net=%2B93%2C971&lph=%2B559&theme=light&exp=1796387207&sig=ySqLxndfFB2PiEkesrr6ei7ZtQTsQ64w20QmQNemqeQ">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=227&added=%2B157%2C760&removed=-63%2C789&net=%2B93%2C971&lph=%2B559&theme=dark&exp=1796387207&sig=-bnkt0sG7aNwajJbopLlQdu9l4QP0eBjb-ScJJc0ceE" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(27 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(28 PRs)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.)</li>
 
   <li><strong><a href="https://github.com/bunizao/douyin-ember">bunizao/douyin-ember</a></strong> — hmm im just a janitor 🧹. better now, or still a mess?</li>
 
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(4 PRs)</em></li>
+
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs.</li>
+
+  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(2 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/okta-auth">bunizao/okta-auth</a></strong> — CLI and MCP server for Okta SSO authentication with persistent session management <em>(2 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(2 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(2 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(2 PRs)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
