@@ -28,17 +28,19 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=9&commits=186&added=%2B149%2C709&removed=-56%2C330&net=%2B93%2C379&lph=%2B556&theme=dark&exp=1796460216&sig=4IPXWZOl5Zp6AuXI0jCSyMMnvZfU02062tDfztYlUdA">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=9&commits=186&added=%2B149%2C709&removed=-56%2C330&net=%2B93%2C379&lph=%2B556&theme=light&exp=1796460216&sig=H60_EP5WdF71C2bHV1eKZryTS1go3pwFF0Kuxo9zG7Y">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=9&commits=186&added=%2B149%2C709&removed=-56%2C330&net=%2B93%2C379&lph=%2B556&theme=dark&exp=1796460216&sig=4IPXWZOl5Zp6AuXI0jCSyMMnvZfU02062tDfztYlUdA" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=194&added=%2B146%2C633&removed=-57%2C924&net=%2B88%2C709&lph=%2B528&theme=dark&exp=1796496844&sig=K4MPGXHvUjv-j-Zz-FJ9IPAaS1K56YxlVv-vTqBP6kM">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=194&added=%2B146%2C633&removed=-57%2C924&net=%2B88%2C709&lph=%2B528&theme=light&exp=1796496844&sig=Gobnqoc7_meBc2sjJugItA2Ssd33lzr1SvQRf4x62AM">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=194&added=%2B146%2C633&removed=-57%2C924&net=%2B88%2C709&lph=%2B528&theme=dark&exp=1796496844&sig=K4MPGXHvUjv-j-Zz-FJ9IPAaS1K56YxlVv-vTqBP6kM" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(25 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(31 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know.</li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see.</li>
+
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only.</li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(4 PRs)</em></li>
 
@@ -53,5 +55,7 @@
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(2 PRs)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(1 PR)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
