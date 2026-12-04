@@ -28,19 +28,17 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=227&added=%2B157%2C760&removed=-63%2C789&net=%2B93%2C971&lph=%2B559&theme=dark&exp=1796387207&sig=-bnkt0sG7aNwajJbopLlQdu9l4QP0eBjb-ScJJc0ceE">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=227&added=%2B157%2C760&removed=-63%2C789&net=%2B93%2C971&lph=%2B559&theme=light&exp=1796387207&sig=ySqLxndfFB2PiEkesrr6ei7ZtQTsQ64w20QmQNemqeQ">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=227&added=%2B157%2C760&removed=-63%2C789&net=%2B93%2C971&lph=%2B559&theme=dark&exp=1796387207&sig=-bnkt0sG7aNwajJbopLlQdu9l4QP0eBjb-ScJJc0ceE" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=9&commits=186&added=%2B149%2C709&removed=-56%2C330&net=%2B93%2C379&lph=%2B556&theme=dark&exp=1796460216&sig=4IPXWZOl5Zp6AuXI0jCSyMMnvZfU02062tDfztYlUdA">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=9&commits=186&added=%2B149%2C709&removed=-56%2C330&net=%2B93%2C379&lph=%2B556&theme=light&exp=1796460216&sig=H60_EP5WdF71C2bHV1eKZryTS1go3pwFF0Kuxo9zG7Y">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=9&commits=186&added=%2B149%2C709&removed=-56%2C330&net=%2B93%2C379&lph=%2B556&theme=dark&exp=1796460216&sig=4IPXWZOl5Zp6AuXI0jCSyMMnvZfU02062tDfztYlUdA" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(28 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(25 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.)</li>
-
-  <li><strong><a href="https://github.com/bunizao/douyin-ember">bunizao/douyin-ember</a></strong> — hmm im just a janitor 🧹. better now, or still a mess?</li>
+  <li><strong>bunizao/private-repo</strong> — If you know, you know.</li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(4 PRs)</em></li>
 
