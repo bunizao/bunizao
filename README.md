@@ -28,21 +28,21 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=179&added=%2B137%2C490&removed=-46%2C637&net=%2B90%2C853&lph=%2B541&theme=dark&exp=1796627420&sig=LOJZggJHneGkZsYH5fES-RH9kTlTjobQWThzcIgg8YU">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=179&added=%2B137%2C490&removed=-46%2C637&net=%2B90%2C853&lph=%2B541&theme=light&exp=1796627420&sig=2SKIudFdVm4cgkrwDuc7lNdJiBOuE7wbZiwbWUCQa5s">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=179&added=%2B137%2C490&removed=-46%2C637&net=%2B90%2C853&lph=%2B541&theme=dark&exp=1796627420&sig=LOJZggJHneGkZsYH5fES-RH9kTlTjobQWThzcIgg8YU" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=dark&exp=1796668709&sig=4NSIg58uW4jgyGPHk2RGx6p4_DKId-70tJc3Ca9bIbA">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=light&exp=1796668709&sig=1_vTBBDR17nnlR76gaBQhvgp-t_gFTIaJJR4li6N4_c">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=dark&exp=1796668709&sig=4NSIg58uW4jgyGPHk2RGx6p4_DKId-70tJc3Ca9bIbA" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(29 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(38 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am.</li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see.</li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only.</li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this.</li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(4 PRs)</em></li>
 
@@ -58,6 +58,6 @@
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(2 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(1 PR)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
