@@ -28,21 +28,21 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=dark&exp=1796668709&sig=4NSIg58uW4jgyGPHk2RGx6p4_DKId-70tJc3Ca9bIbA">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=light&exp=1796668709&sig=1_vTBBDR17nnlR76gaBQhvgp-t_gFTIaJJR4li6N4_c">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=dark&exp=1796668709&sig=4NSIg58uW4jgyGPHk2RGx6p4_DKId-70tJc3Ca9bIbA" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=dark&exp=1796694509&sig=yiFq85hdklTeiEj0MDlpS61Dk0_PK3D9Pn8_EYCEXds">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=light&exp=1796694509&sig=FlCdqI9z4QNSA50HvyhQ4w6VCWBjxLdTU7Woc1bwhF8">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=227&added=%2B229%2C952&removed=-114%2C834&net=%2B115%2C118&lph=%2B685&theme=dark&exp=1796694509&sig=yiFq85hdklTeiEj0MDlpS61Dk0_PK3D9Pn8_EYCEXds" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(38 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(34 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see.</li>
+  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably.</li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this.</li>
+  <li><strong>bunizao/private-repo</strong> — Shh.</li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(4 PRs)</em></li>
 
