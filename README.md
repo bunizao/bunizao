@@ -18,6 +18,10 @@
   </picture>
 </a>
 
+<br/>
+
+<sub>PGP <code>0EF4 8EFE 5125 738B 8101  96F7 4252 FAEC CB58 26DB</code> · <a href="https://buxx.me/verify">Verify it's me</a> · <a href="https://keyoxide.org/0EF48EFE5125738B810196F74252FAECCB5826DB">Keyoxide</a></sub>
+
 <br/><br/>
 
 <!-- GitHub Stats + Activity Panel: side by side -->
