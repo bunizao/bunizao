@@ -28,21 +28,21 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=219&added=%2B181%2C942&removed=-101%2C160&net=%2B80%2C782&lph=%2B481&theme=dark&exp=1796748582&sig=fg3qDPjtDrMVmbKTycFNkh81TqHBsVBRb_tIblbIxPU">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=219&added=%2B181%2C942&removed=-101%2C160&net=%2B80%2C782&lph=%2B481&theme=light&exp=1796748582&sig=lO-9d-zu_ne5-5gJfmC2g2uCDzbrJkbyh0JDW1RRLT4">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=219&added=%2B181%2C942&removed=-101%2C160&net=%2B80%2C782&lph=%2B481&theme=dark&exp=1796748582&sig=fg3qDPjtDrMVmbKTycFNkh81TqHBsVBRb_tIblbIxPU" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=220&added=%2B181%2C635&removed=-101%2C174&net=%2B80%2C461&lph=%2B479&theme=dark&exp=1796798573&sig=0aY3HskY7qfcnlBYsWS2flhChQ5aAMkPzUXYraktO2E">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=220&added=%2B181%2C635&removed=-101%2C174&net=%2B80%2C461&lph=%2B479&theme=light&exp=1796798573&sig=WO2WrUAlp42hK8QkPNGfR_InUyRG4jqNH19PzwFUOTc">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=220&added=%2B181%2C635&removed=-101%2C174&net=%2B80%2C461&lph=%2B479&theme=dark&exp=1796798573&sig=0aY3HskY7qfcnlBYsWS2flhChQ5aAMkPzUXYraktO2E" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(35 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(29 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see.</li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret.</li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better.</li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this.</li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(9 PRs)</em></li>
 
@@ -58,9 +58,9 @@
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(6 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(1 PR)</em></li>
-
   <li><strong><a href="https://github.com/zhaohappy/cheap">zhaohappy/cheap</a></strong> — 一个用于多线程和高性能 WebAssembly 程序开发的工具库 <em>(1 PR)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/zhaohappy/common">zhaohappy/common</a></strong> — 一个通用的组件、方法、工具库 <em>(1 PR)</em></li>
 </ul>
