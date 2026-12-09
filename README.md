@@ -32,31 +32,31 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=233&added=%2B203%2C274&removed=-87%2C243&net=%2B116%2C031&lph=%2B691&theme=dark&exp=1796853116&sig=ZbnSWplUlQJKiMDHNJobB-AtNkuQiMWV4uIyVtqan_Y">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=233&added=%2B203%2C274&removed=-87%2C243&net=%2B116%2C031&lph=%2B691&theme=light&exp=1796853116&sig=jHnZ10RVblBASdSN6AlqPW15eZBKXXbEKdnolMmu77U">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=233&added=%2B203%2C274&removed=-87%2C243&net=%2B116%2C031&lph=%2B691&theme=dark&exp=1796853116&sig=ZbnSWplUlQJKiMDHNJobB-AtNkuQiMWV4uIyVtqan_Y" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=270&added=%2B280%2C186&removed=-94%2C561&net=%2B185%2C625&lph=%2B1%2C105&theme=dark&exp=1796900388&sig=Smn94PNg_0A06sQHY_GwgD5tYHU5a1O1An3GEr7tPpY">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=270&added=%2B280%2C186&removed=-94%2C561&net=%2B185%2C625&lph=%2B1%2C105&theme=light&exp=1796900388&sig=dWkZAw5RKZb4GLczGiFbTmmoIZT4n14rKmk8ajOlemI">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=270&added=%2B280%2C186&removed=-94%2C561&net=%2B185%2C625&lph=%2B1%2C105&theme=dark&exp=1796900388&sig=Smn94PNg_0A06sQHY_GwgD5tYHU5a1O1An3GEr7tPpY" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(31 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(33 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am.</li>
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only.</li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(5 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(10 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(15 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(7 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — If you know, you know.</li>
 
-  <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(6 PRs)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(6 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(6 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(6 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(6 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(6 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/okta-auth">bunizao/okta-auth</a></strong> — CLI and MCP server for Okta SSO authentication with persistent session management <em>(6 PRs)</em></li>
 
