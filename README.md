@@ -32,39 +32,39 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=270&added=%2B280%2C186&removed=-94%2C561&net=%2B185%2C625&lph=%2B1%2C105&theme=dark&exp=1796900388&sig=Smn94PNg_0A06sQHY_GwgD5tYHU5a1O1An3GEr7tPpY">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=270&added=%2B280%2C186&removed=-94%2C561&net=%2B185%2C625&lph=%2B1%2C105&theme=light&exp=1796900388&sig=dWkZAw5RKZb4GLczGiFbTmmoIZT4n14rKmk8ajOlemI">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=270&added=%2B280%2C186&removed=-94%2C561&net=%2B185%2C625&lph=%2B1%2C105&theme=dark&exp=1796900388&sig=Smn94PNg_0A06sQHY_GwgD5tYHU5a1O1An3GEr7tPpY" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=252&added=%2B245%2C756&removed=-91%2C790&net=%2B153%2C966&lph=%2B916&theme=dark&exp=1796967383&sig=7GlgLA_ZE5VH213vCDK2nfusX3sEHQXVLdBnmUhStlM">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=252&added=%2B245%2C756&removed=-91%2C790&net=%2B153%2C966&lph=%2B916&theme=light&exp=1796967383&sig=8q9qcqzTPzy2Hkm5OXDmu0mG_K-B9PdZcFebZI38HSE">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=252&added=%2B245%2C756&removed=-91%2C790&net=%2B153%2C966&lph=%2B916&theme=dark&exp=1796967383&sig=7GlgLA_ZE5VH213vCDK2nfusX3sEHQXVLdBnmUhStlM" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Shh. <em>(33 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(30 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — Classified. Eyes only.</li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(5 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(15 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is.</li>
 
-  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(7 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know.</li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(11 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(6 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(4 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(6 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(4 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(6 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(4 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/okta-auth">bunizao/okta-auth</a></strong> — CLI and MCP server for Okta SSO authentication with persistent session management <em>(6 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/okta-auth">bunizao/okta-auth</a></strong> — CLI and MCP server for Okta SSO authentication with persistent session management <em>(4 PRs)</em></li>
 
   <li><strong><a href="https://github.com/zhaohappy/cheap">zhaohappy/cheap</a></strong> — 一个用于多线程和高性能 WebAssembly 程序开发的工具库 <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/bunizao">bunizao/bunizao</a></strong> — No public description.</li>
 
-  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/zhaohappy/common">zhaohappy/common</a></strong> — 一个通用的组件、方法、工具库 <em>(1 PR)</em></li>
 </ul>
