@@ -32,25 +32,23 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=16&commits=317&added=%2B354%2C522&removed=-106%2C816&net=%2B247%2C706&lph=%2B1%2C474&theme=dark&exp=1797045262&sig=rFIIn-ufDU37A6TjUo_nEiFzYd6IkjkRNJ-dmx8x1Bo">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=16&commits=317&added=%2B354%2C522&removed=-106%2C816&net=%2B247%2C706&lph=%2B1%2C474&theme=light&exp=1797045262&sig=Eh-cdDPUjT4kYLZ0ZJ207p3QSmbc5YwWOg5mhHtG8mg">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=16&commits=317&added=%2B354%2C522&removed=-106%2C816&net=%2B247%2C706&lph=%2B1%2C474&theme=dark&exp=1797045262&sig=rFIIn-ufDU37A6TjUo_nEiFzYd6IkjkRNJ-dmx8x1Bo" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=20&commits=325&added=%2B417%2C803&removed=-125%2C986&net=%2B291%2C817&lph=%2B1%2C737&theme=dark&exp=1797112279&sig=dd5JcLWRNFp5nmZtUtZU0BA6sxsvDbjz9ffo_0J3n-Y">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=20&commits=325&added=%2B417%2C803&removed=-125%2C986&net=%2B291%2C817&lph=%2B1%2C737&theme=light&exp=1797112279&sig=J1Qe9bX11HC8wqAzETI5_ZruaK34hwi2Eo_bSyOhZAY">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=20&commits=325&added=%2B417%2C803&removed=-125%2C986&net=%2B291%2C817&lph=%2B1%2C737&theme=dark&exp=1797112279&sig=dd5JcLWRNFp5nmZtUtZU0BA6sxsvDbjz9ffo_0J3n-Y" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Shh. <em>(30 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(32 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(23 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(36 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this.</li>
-
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(7 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better.</li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(4 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(5 PRs)</em></li>
 
@@ -60,13 +58,23 @@
 
   <li><strong><a href="https://github.com/bunizao/okta-auth">bunizao/okta-auth</a></strong> — CLI and MCP server for Okta SSO authentication with persistent session management <em>(4 PRs)</em></li>
 
+  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am.</li>
+
+  <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(9 PRs)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(5 PRs)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(1 PR)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(2 PRs)</em></li>
+
   <li><strong><a href="https://github.com/zhaohappy/cheap">zhaohappy/cheap</a></strong> — 一个用于多线程和高性能 WebAssembly 程序开发的工具库 <em>(1 PR)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(3 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/bunizao">bunizao/bunizao</a></strong> — No public description.</li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/withastro/astro">withastro/astro</a></strong> — The web framework for content-driven websites. <em>(1 PR)</em></li>
 
