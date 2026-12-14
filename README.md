@@ -32,23 +32,23 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=312&added=%2B430%2C257&removed=-139%2C122&net=%2B291%2C135&lph=%2B1%2C733&theme=dark&exp=1797227641&sig=lQ-sl-25-0yeTBTB3Br2jCRWTUhMPmUwYgxGHf0UHZ0">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=312&added=%2B430%2C257&removed=-139%2C122&net=%2B291%2C135&lph=%2B1%2C733&theme=light&exp=1797227641&sig=UT40AENECYdpF4fqoajnzC4vXhIduLtxr8x1i8PquJY">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=312&added=%2B430%2C257&removed=-139%2C122&net=%2B291%2C135&lph=%2B1%2C733&theme=dark&exp=1797227641&sig=lQ-sl-25-0yeTBTB3Br2jCRWTUhMPmUwYgxGHf0UHZ0" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=265&added=%2B330%2C326&removed=-69%2C098&net=%2B261%2C228&lph=%2B1%2C555&theme=dark&exp=1797298912&sig=kyWDx-Hm6C3BzEpLrMo2luKWdh0FkkdEWTh7NHfnhuc">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=265&added=%2B330%2C326&removed=-69%2C098&net=%2B261%2C228&lph=%2B1%2C555&theme=light&exp=1797298912&sig=ud564xr5_MvFWWKD-rpum0Pv7ZnPbNcKTdhapZyw7Do">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=265&added=%2B330%2C326&removed=-69%2C098&net=%2B261%2C228&lph=%2B1%2C555&theme=dark&exp=1797298912&sig=kyWDx-Hm6C3BzEpLrMo2luKWdh0FkkdEWTh7NHfnhuc" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(46 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(47 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(19 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(10 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(8 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(5 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(6 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(6 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(5 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(5 PRs)</em></li>
 
@@ -60,13 +60,13 @@
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(10 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret.</li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see.</li>
 
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(7 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(7 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket</li>
 
-  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/zhaohappy/cheap">zhaohappy/cheap</a></strong> — 一个用于多线程和高性能 WebAssembly 程序开发的工具库 <em>(1 PR)</em></li>
 
