@@ -32,9 +32,9 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=192&added=%2B187%2C806&removed=-50%2C052&net=%2B137%2C754&lph=%2B820&theme=dark&exp=1797498623&sig=IJGmh45Qua8B-e0bmc1O8Frv6lbfbSF-6ffuaCCqFhk">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=192&added=%2B187%2C806&removed=-50%2C052&net=%2B137%2C754&lph=%2B820&theme=light&exp=1797498623&sig=EqbfPEbHJiG0GgzmW1ch_Qz8cOu0zalPVngEv1goPzQ">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=192&added=%2B187%2C806&removed=-50%2C052&net=%2B137%2C754&lph=%2B820&theme=dark&exp=1797498623&sig=IJGmh45Qua8B-e0bmc1O8Frv6lbfbSF-6ffuaCCqFhk" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797537080&sig=TGDb7EDdFTFWjfwbA4CpC9VWvjc68QJIj3u12ulU2D8">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=light&exp=1797537080&sig=A6B1qAYD1qbQjWKDHKiDhxsbzxicujkFGVfEtFa8tqE">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797537080&sig=TGDb7EDdFTFWjfwbA4CpC9VWvjc68QJIj3u12ulU2D8" alt="Recent Activity Stats" />
 </picture>
 
 </div>
@@ -42,21 +42,21 @@
 <ul>
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(56 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(7 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(7 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(14 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(16 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(5 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(4 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(10 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(10 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(11 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(1 PR)</em></li>
-
   <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
 
