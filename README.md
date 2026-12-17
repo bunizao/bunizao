@@ -32,31 +32,31 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797556920&sig=LYbBCs5p8Yh1pyBCnVNFjHefunno7oLL1mdij0V7_Uc">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=light&exp=1797556920&sig=rxHAKSaKOm2WxXtqyegBdQl9pqlrnBzGvKchh23zRSA">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797556920&sig=LYbBCs5p8Yh1pyBCnVNFjHefunno7oLL1mdij0V7_Uc" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=155&added=%2B134%2C968&removed=-45%2C378&net=%2B89%2C590&lph=%2B533&theme=dark&exp=1797593566&sig=p5guBXUa_yVFGEvhKwrk53ree8nze6GjvD1WWJHB7sg">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=155&added=%2B134%2C968&removed=-45%2C378&net=%2B89%2C590&lph=%2B533&theme=light&exp=1797593566&sig=1_M32vaLILj-zyakicQjXuSGIJx3T0qvspSi5NICJdA">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=155&added=%2B134%2C968&removed=-45%2C378&net=%2B89%2C590&lph=%2B533&theme=dark&exp=1797593566&sig=p5guBXUa_yVFGEvhKwrk53ree8nze6GjvD1WWJHB7sg" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(51 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(52 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(7 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(7 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(13 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(15 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(5 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(5 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(4 PRs)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(10 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(10 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(11 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(1 PR)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(4 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
 
