@@ -32,35 +32,33 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797537080&sig=TGDb7EDdFTFWjfwbA4CpC9VWvjc68QJIj3u12ulU2D8">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=light&exp=1797537080&sig=A6B1qAYD1qbQjWKDHKiDhxsbzxicujkFGVfEtFa8tqE">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=13&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797537080&sig=TGDb7EDdFTFWjfwbA4CpC9VWvjc68QJIj3u12ulU2D8" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797556920&sig=LYbBCs5p8Yh1pyBCnVNFjHefunno7oLL1mdij0V7_Uc">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=light&exp=1797556920&sig=rxHAKSaKOm2WxXtqyegBdQl9pqlrnBzGvKchh23zRSA">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=182&added=%2B172%2C746&removed=-48%2C246&net=%2B124%2C500&lph=%2B741&theme=dark&exp=1797556920&sig=LYbBCs5p8Yh1pyBCnVNFjHefunno7oLL1mdij0V7_Uc" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(56 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(51 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(7 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(7 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(16 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(13 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(5 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(4 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(10 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(10 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(11 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(1 PR)</em></li>
 
