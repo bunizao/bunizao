@@ -32,33 +32,35 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=107&added=%2B68%2C978&removed=-24%2C607&net=%2B44%2C371&lph=%2B264&theme=dark&exp=1797678647&sig=3gihUuU_T7chM70B98s6CQmB17bPmWuWC0QKeuFswok">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=107&added=%2B68%2C978&removed=-24%2C607&net=%2B44%2C371&lph=%2B264&theme=light&exp=1797678647&sig=_N8qHMpKzUzwLebjWe1TrI3PqzXwvhh8lKTv7V_ILPc">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=107&added=%2B68%2C978&removed=-24%2C607&net=%2B44%2C371&lph=%2B264&theme=dark&exp=1797678647&sig=3gihUuU_T7chM70B98s6CQmB17bPmWuWC0QKeuFswok" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=113&added=%2B85%2C449&removed=-23%2C625&net=%2B61%2C824&lph=%2B368&theme=dark&exp=1797709108&sig=TtnKWHKpjyrmD2ErhoRfjbbtN9CtCk7yPWJS12Dq2m0">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=113&added=%2B85%2C449&removed=-23%2C625&net=%2B61%2C824&lph=%2B368&theme=light&exp=1797709108&sig=PKgT1jvjllsDrp8U0QuBlzXENg-FFvcPUuwuW8se94w">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=113&added=%2B85%2C449&removed=-23%2C625&net=%2B61%2C824&lph=%2B368&theme=dark&exp=1797709108&sig=TtnKWHKpjyrmD2ErhoRfjbbtN9CtCk7yPWJS12Dq2m0" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(7 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(24 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(15 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(7 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(41 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(42 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(11 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(11 PRs)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(11 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(8 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(5 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(2 PRs)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
+  <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket</li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(1 PR)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(1 PR)</em></li>
 </ul>
