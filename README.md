@@ -32,36 +32,34 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=152&added=%2B132%2C748&removed=-45%2C090&net=%2B87%2C658&lph=%2B522&theme=dark&exp=1797636574&sig=G5KolsQg3UDlAbhCkODFRkpuGhcB7557YrC4FiVUYiE">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=152&added=%2B132%2C748&removed=-45%2C090&net=%2B87%2C658&lph=%2B522&theme=light&exp=1797636574&sig=1PQgwBJXKBLNa6Fdcik4iE4Z87gW6XJMN8L61AsIYl0">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=152&added=%2B132%2C748&removed=-45%2C090&net=%2B87%2C658&lph=%2B522&theme=dark&exp=1797636574&sig=G5KolsQg3UDlAbhCkODFRkpuGhcB7557YrC4FiVUYiE" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=152&added=%2B132%2C748&removed=-45%2C090&net=%2B87%2C658&lph=%2B522&theme=dark&exp=1797656363&sig=-AjzmFngePI2XKpYx4hU_CUDRYcc33dTZJPfYRrIhbo">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=152&added=%2B132%2C748&removed=-45%2C090&net=%2B87%2C658&lph=%2B522&theme=light&exp=1797656363&sig=GI343161dTk2uJtQ2LIxMpKJRF8EuawbZqA6xLgf6rw">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=152&added=%2B132%2C748&removed=-45%2C090&net=%2B87%2C658&lph=%2B522&theme=dark&exp=1797656363&sig=-AjzmFngePI2XKpYx4hU_CUDRYcc33dTZJPfYRrIhbo" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(7 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(7 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(52 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(40 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(15 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(15 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(5 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(5 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(10 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(10 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(11 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(8 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(1 PR)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(4 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit">bunizao/cli-kit</a></strong> — CLI contracts for unicorn <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(1 PR)</em></li>
 
-  <li><strong><a href="https://github.com/withastro/astro">withastro/astro</a></strong> — The web framework for content-driven websites. <em>(1 PR)</em></li>
+  <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(1 PR)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
