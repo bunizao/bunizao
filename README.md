@@ -32,34 +32,40 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=188&added=%2B73%2C792&removed=-22%2C113&net=%2B51%2C679&lph=%2B308&theme=dark&exp=1797991316&sig=9Pr4X1pk_tPmerDzLlvUqN6PENxWQZ_NF_IZ7keX1Ps">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=188&added=%2B73%2C792&removed=-22%2C113&net=%2B51%2C679&lph=%2B308&theme=light&exp=1797991316&sig=7SJh8qyr66TxemT1weOqmf8ZvHdjU7OEZpxrMmuOjV4">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=188&added=%2B73%2C792&removed=-22%2C113&net=%2B51%2C679&lph=%2B308&theme=dark&exp=1797991316&sig=9Pr4X1pk_tPmerDzLlvUqN6PENxWQZ_NF_IZ7keX1Ps" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=420&added=%2B373%2C049&removed=-98%2C984&net=%2B274%2C065&lph=%2B1%2C631&theme=dark&exp=1798029114&sig=0qOTf1CqUHhm5vLcDNBx0lH20v-JYJ9rW416b__G3Fo">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=420&added=%2B373%2C049&removed=-98%2C984&net=%2B274%2C065&lph=%2B1%2C631&theme=light&exp=1798029114&sig=fM11pEjhfMouD6XOWURx5WP6zGddjFhev1EIiYf1UDA">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=14&commits=420&added=%2B373%2C049&removed=-98%2C984&net=%2B274%2C065&lph=%2B1%2C631&theme=dark&exp=1798029114&sig=0qOTf1CqUHhm5vLcDNBx0lH20v-JYJ9rW416b__G3Fo" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(60 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(79 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(10 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(3 PRs, 2 issues)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(10 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(2 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(2 PRs)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket</li>
+  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle.</li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(6 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(3 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(2 PRs)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(2 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket</li>
+
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(7 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Shh. <em>(1 PR)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(1 PR)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
