@@ -32,32 +32,34 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=184&added=%2B71%2C147&removed=-21%2C552&net=%2B49%2C595&lph=%2B295&theme=dark&exp=1797968702&sig=ezQlJQNuacn_0fWhBmPIi70CPTR9Xkax4jus4Lr0Kmg">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=184&added=%2B71%2C147&removed=-21%2C552&net=%2B49%2C595&lph=%2B295&theme=light&exp=1797968702&sig=6_siboDxnYmYQz-GEs45q-aRBG303enTgJRtjAk6eR0">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=10&commits=184&added=%2B71%2C147&removed=-21%2C552&net=%2B49%2C595&lph=%2B295&theme=dark&exp=1797968702&sig=ezQlJQNuacn_0fWhBmPIi70CPTR9Xkax4jus4Lr0Kmg" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=188&added=%2B73%2C792&removed=-22%2C113&net=%2B51%2C679&lph=%2B308&theme=dark&exp=1797991316&sig=9Pr4X1pk_tPmerDzLlvUqN6PENxWQZ_NF_IZ7keX1Ps">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=188&added=%2B73%2C792&removed=-22%2C113&net=%2B51%2C679&lph=%2B308&theme=light&exp=1797991316&sig=7SJh8qyr66TxemT1weOqmf8ZvHdjU7OEZpxrMmuOjV4">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=11&commits=188&added=%2B73%2C792&removed=-22%2C113&net=%2B51%2C679&lph=%2B308&theme=dark&exp=1797991316&sig=9Pr4X1pk_tPmerDzLlvUqN6PENxWQZ_NF_IZ7keX1Ps" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(52 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(60 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(10 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(2 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(2 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(2 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket</li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle.</li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(18 PRs)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(4 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(6 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(1 PR)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(1 PR)</em></li>
+
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
