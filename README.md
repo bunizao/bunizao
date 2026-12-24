@@ -32,37 +32,37 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C508&added=%2B1%2C067%2C251&removed=-285%2C334&net=%2B781%2C917&lph=%2B4%2C654&theme=dark&exp=1798132218&sig=6EU7Awe5Co-no6IWf_NilRuJBMtiyAa8e4kS-clV9ao">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C508&added=%2B1%2C067%2C251&removed=-285%2C334&net=%2B781%2C917&lph=%2B4%2C654&theme=light&exp=1798132218&sig=oki7h3rELnsVW5hH27tJvnSQx_HTLxgXON_TVdkjhdk">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C508&added=%2B1%2C067%2C251&removed=-285%2C334&net=%2B781%2C917&lph=%2B4%2C654&theme=dark&exp=1798132218&sig=6EU7Awe5Co-no6IWf_NilRuJBMtiyAa8e4kS-clV9ao" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C580&added=%2B1%2C108%2C293&removed=-295%2C433&net=%2B812%2C860&lph=%2B4%2C838&theme=dark&exp=1798157349&sig=QXq5sPBM9pIMTxK2r9rZ-xwsS9ngkFG25kD_myLSdgY">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C580&added=%2B1%2C108%2C293&removed=-295%2C433&net=%2B812%2C860&lph=%2B4%2C838&theme=light&exp=1798157349&sig=wkZ3bOlSBSSZZlsxONFYBaHG2hImUCsTIRpzp53uDHE">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C580&added=%2B1%2C108%2C293&removed=-295%2C433&net=%2B812%2C860&lph=%2B4%2C838&theme=dark&exp=1798157349&sig=QXq5sPBM9pIMTxK2r9rZ-xwsS9ngkFG25kD_myLSdgY" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(219 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(233 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(84 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(85 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(4 PRs, 2 issues)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — 404: description not found. Intentionally. <em>(12 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(12 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(2 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(2 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(2 PRs)</em></li>
+  <li><strong><a href="https://github.com/bunizao/ogis">bunizao/ogis</a></strong> — A dynamic Open Graph image generation service with custom themes. Built on Next.js. <em>(3 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/unheic">bunizao/unheic</a></strong> — Opens HEIC photos in the browser with the HEVC decoder the system already has. Also removes location and other metadata from photos and v... <em>(1 PR)</em></li>
+  <li><strong><a href="https://github.com/bunizao/unheic">bunizao/unheic</a></strong> — Opens HEIC photos in the browser with the HEVC decoder the system already has. Also removes location and other metadata from photos and v... <em>(2 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(1 PR)</em></li>
+  <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(2 PRs)</em></li>
+
+  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(3 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle.</li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(3 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(3 PRs)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(5 PRs)</em></li>
 
@@ -70,7 +70,7 @@
 
   <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/withastro/astro">withastro/astro</a></strong> — The web framework for content-driven websites. <em>(1 PR)</em></li>
 </ul>
