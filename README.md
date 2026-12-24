@@ -32,21 +32,21 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C580&added=%2B1%2C108%2C293&removed=-295%2C433&net=%2B812%2C860&lph=%2B4%2C838&theme=dark&exp=1798157349&sig=QXq5sPBM9pIMTxK2r9rZ-xwsS9ngkFG25kD_myLSdgY">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C580&added=%2B1%2C108%2C293&removed=-295%2C433&net=%2B812%2C860&lph=%2B4%2C838&theme=light&exp=1798157349&sig=wkZ3bOlSBSSZZlsxONFYBaHG2hImUCsTIRpzp53uDHE">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C580&added=%2B1%2C108%2C293&removed=-295%2C433&net=%2B812%2C860&lph=%2B4%2C838&theme=dark&exp=1798157349&sig=QXq5sPBM9pIMTxK2r9rZ-xwsS9ngkFG25kD_myLSdgY" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C770&added=%2B1%2C287%2C594&removed=-622%2C866&net=%2B664%2C728&lph=%2B3%2C957&theme=dark&exp=1798201009&sig=u1u1DCJoNbMYRRttIA0Gh3GZ_kVfyukZrRSvilFJLX4">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C770&added=%2B1%2C287%2C594&removed=-622%2C866&net=%2B664%2C728&lph=%2B3%2C957&theme=light&exp=1798201009&sig=Fr-uPP21qHm8dZ33y3lxB7wWFABxCmJsjzaJAad8cC0">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=1%2C770&added=%2B1%2C287%2C594&removed=-622%2C866&net=%2B664%2C728&lph=%2B3%2C957&theme=dark&exp=1798201009&sig=u1u1DCJoNbMYRRttIA0Gh3GZ_kVfyukZrRSvilFJLX4" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(233 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(251 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(85 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(88 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(4 PRs, 2 issues)</em></li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(4 PRs, 2 issues)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(12 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(12 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(2 PRs)</em></li>
 
@@ -62,15 +62,15 @@
 
   <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(3 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(5 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Shh. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/withastro/astro">withastro/astro</a></strong> — The web framework for content-driven websites. <em>(1 PR)</em></li>
 </ul>
