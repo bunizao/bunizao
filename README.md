@@ -32,9 +32,9 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=2%2C224&added=%2B1%2C811%2C914&removed=-1%2C229%2C741&net=%2B582%2C173&lph=%2B3%2C465&theme=dark&exp=1798414319&sig=pbw3R9vBiyEEy0IChfWwoFfAhZf-w9duMn77Mb3DLP0">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=2%2C224&added=%2B1%2C811%2C914&removed=-1%2C229%2C741&net=%2B582%2C173&lph=%2B3%2C465&theme=light&exp=1798414319&sig=bslQwy59R1lcvtDJjRUehCirx4GHDsa0rwcUvD03WS0">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=17&commits=2%2C224&added=%2B1%2C811%2C914&removed=-1%2C229%2C741&net=%2B582%2C173&lph=%2B3%2C465&theme=dark&exp=1798414319&sig=pbw3R9vBiyEEy0IChfWwoFfAhZf-w9duMn77Mb3DLP0" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=16&commits=2%2C224&added=%2B1%2C811%2C914&removed=-1%2C229%2C741&net=%2B582%2C173&lph=%2B3%2C465&theme=dark&exp=1798435706&sig=CbR35gKDcthPZrZ3p6AAFyY3G_MKMSg9dVTeoNY2kW8">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=16&commits=2%2C224&added=%2B1%2C811%2C914&removed=-1%2C229%2C741&net=%2B582%2C173&lph=%2B3%2C465&theme=light&exp=1798435706&sig=i8uVdwnT0XKknMRRhEa9sKpLcewcqmuFgkVhpjUHPos">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=16&commits=2%2C224&added=%2B1%2C811%2C914&removed=-1%2C229%2C741&net=%2B582%2C173&lph=%2B3%2C465&theme=dark&exp=1798435706&sig=CbR35gKDcthPZrZ3p6AAFyY3G_MKMSg9dVTeoNY2kW8" alt="Recent Activity Stats" />
 </picture>
 
 </div>
@@ -42,7 +42,7 @@
 <ul>
   <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(315 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Shh. <em>(111 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(97 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — The less you know, the better. <em>(4 PRs, 2 issues)</em></li>
 
@@ -58,19 +58,17 @@
 
   <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(3 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(2 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(3 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Access denied. (For now.) <em>(3 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(3 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(2 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Shh. <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(2 PRs)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(1 PR)</em></li>
 
   <li><strong><a href="https://github.com/withastro/astro">withastro/astro</a></strong> — The web framework for content-driven websites. <em>(1 PR)</em></li>
 </ul>
