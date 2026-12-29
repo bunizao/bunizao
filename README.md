@@ -32,9 +32,9 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=2%2C360&added=%2B1%2C849%2C108&removed=-1%2C230%2C323&net=%2B618%2C785&lph=%2B3%2C683&theme=dark&exp=1798577054&sig=WtyQUZBwrxFBTT9_vkOc10Den88qBDo7fhFUhkXvAjE">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=2%2C360&added=%2B1%2C849%2C108&removed=-1%2C230%2C323&net=%2B618%2C785&lph=%2B3%2C683&theme=light&exp=1798577054&sig=syxaaO90r9JX9jKXnLcyEBz4-Pa11vlP__VQyDbr4VQ">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=19&commits=2%2C360&added=%2B1%2C849%2C108&removed=-1%2C230%2C323&net=%2B618%2C785&lph=%2B3%2C683&theme=dark&exp=1798577054&sig=WtyQUZBwrxFBTT9_vkOc10Den88qBDo7fhFUhkXvAjE" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=18&commits=2%2C281&added=%2B1%2C753%2C657&removed=-1%2C206%2C775&net=%2B546%2C882&lph=%2B3%2C255&theme=dark&exp=1798613733&sig=MMEFhFQ50PBHuCnlER_9dqABlffmbKy1Ajvp3TkMVIY">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=18&commits=2%2C281&added=%2B1%2C753%2C657&removed=-1%2C206%2C775&net=%2B546%2C882&lph=%2B3%2C255&theme=light&exp=1798613733&sig=K8lebvVNoEV8F8vsiVByQotPUZUkp0ZqhZdDZ-pH9zg">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=18&commits=2%2C281&added=%2B1%2C753%2C657&removed=-1%2C206%2C775&net=%2B546%2C882&lph=%2B3%2C255&theme=dark&exp=1798613733&sig=MMEFhFQ50PBHuCnlER_9dqABlffmbKy1Ajvp3TkMVIY" alt="Recent Activity Stats" />
 </picture>
 
 </div>
@@ -42,7 +42,7 @@
 <ul>
   <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(343 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(103 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(88 PRs)</em></li>
 
   <li><strong>bunizao/private-repo</strong> — Shh. <em>(6 PRs, 2 issues)</em></li>
 
@@ -56,25 +56,23 @@
 
   <li><strong><a href="https://github.com/bunizao/moodle-cli">bunizao/moodle-cli</a></strong> — A tool for students to use, calling an agent to operate your Moodle. <em>(2 PRs)</em></li>
 
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(3 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(2 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Some things are better left unsaid. <em>(2 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(4 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-mcp">bunizao/moodle-mcp</a></strong> — MCP server for Moodle. Lives in moodle-cli.</li>
 
-  <li><strong>bunizao/private-repo</strong> — Nothing to see here. Move along. <em>(3 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(1 PR)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(2 PRs)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs. <em>(1 PR)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(2 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-cli">bunizao/ontrack-cli</a></strong> — Terminal-first CLI for OnTrack that reuses your authenticated browser session. <em>(1 PR)</em></li>
 
-  <li><strong><a href="https://github.com/bunizao/ontrack-mcp">bunizao/ontrack-mcp</a></strong> — MCP server for OnTrack (Doubtfire). Lives in ontrack-cli.</li>
+  <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs.</li>
 
-  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this. <em>(1 PR)</em></li>
+  <li><strong><a href="https://github.com/bunizao/ontrack-mcp">bunizao/ontrack-mcp</a></strong> — MCP server for OnTrack (Doubtfire). Lives in ontrack-cli.</li>
 
   <li><strong><a href="https://github.com/withastro/astro">withastro/astro</a></strong> — The web framework for content-driven websites. <em>(1 PR)</em></li>
 </ul>
