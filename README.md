@@ -32,31 +32,27 @@
 </picture>
 <!-- RECENT_ACTIVITY:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=15&commits=823&added=%2B608%2C930&removed=-355%2C984&net=%2B252%2C946&lph=%2B1%2C506&theme=dark&exp=1798825684&sig=dEt-ZLLN84qIJ9irI5SQVqoNPsiOZmYURua8EnbPA5A">
-  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=15&commits=823&added=%2B608%2C930&removed=-355%2C984&net=%2B252%2C946&lph=%2B1%2C506&theme=light&exp=1798825684&sig=-bSbnwE482DQj8llxFd5r1011LYhEZe9NzO95HHFTfI">
-  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=15&commits=823&added=%2B608%2C930&removed=-355%2C984&net=%2B252%2C946&lph=%2B1%2C506&theme=dark&exp=1798825684&sig=dEt-ZLLN84qIJ9irI5SQVqoNPsiOZmYURua8EnbPA5A" alt="Recent Activity Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=777&added=%2B557%2C081&removed=-346%2C992&net=%2B210%2C089&lph=%2B1%2C251&theme=dark&exp=1798852799&sig=FCDtvcNDDEE5ymyF5Bm3PfHhAcc9wkjdgpROe-qbu1Q">
+  <source media="(prefers-color-scheme: light)" srcset="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=777&added=%2B557%2C081&removed=-346%2C992&net=%2B210%2C089&lph=%2B1%2C251&theme=light&exp=1798852799&sig=K_4Acb-4h2ZVzx05Hu5SxqF3vcsvaYBasuGiy7NbRxw">
+  <img height="155" src="https://buxx.me/api/activity-panel.svg?days=7&projects=12&commits=777&added=%2B557%2C081&removed=-346%2C992&net=%2B210%2C089&lph=%2B1%2C251&theme=dark&exp=1798852799&sig=FCDtvcNDDEE5ymyF5Bm3PfHhAcc9wkjdgpROe-qbu1Q" alt="Recent Activity Stats" />
 </picture>
 
 </div>
 
 <ul>
-  <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(130 PRs)</em></li>
+  <li><strong><a href="https://github.com/TuuHub/inkstone">TuuHub/inkstone</a></strong> — Building the next generation of writing, where humans and agents collaborate. <em>(98 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This looked like a good idea at 2am. <em>(59 PRs)</em></li>
-
-  <li><strong><a href="https://github.com/bunizao/mtproto-workers">bunizao/mtproto-workers</a></strong> — A real MTProto 2.0 client that runs inside a Cloudflare Worker, on the FREE tier. <em>(3 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — If you know, you know. <em>(47 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/edgeport">bunizao/edgeport</a></strong> — Expose a local dev server at your own Cloudflare hostname over one outbound WebSocket <em>(2 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — This repo does not exist. Probably. <em>(2 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Classified. Eyes only. <em>(2 PRs)</em></li>
 
-  <li><strong>bunizao/private-repo</strong> — Not all secrets are meant to be kept. This one is. <em>(3 PRs)</em></li>
+  <li><strong>bunizao/private-repo</strong> — Under construction - or maybe just secret. <em>(3 PRs)</em></li>
 
   <li><strong><a href="https://github.com/bunizao/moodle-mcp">bunizao/moodle-mcp</a></strong> — MCP server for Moodle. Lives in moodle-cli.</li>
 
-  <li><strong>bunizao/private-repo</strong> — What lies hidden here? Just wait and see. <em>(1 PR)</em></li>
-
-  <li><strong>bunizao/private-repo</strong> — If you know, you know.</li>
+  <li><strong>bunizao/private-repo</strong> — You weren't supposed to find this.</li>
 
   <li><strong><a href="https://github.com/bunizao/edstem-cli">bunizao/edstem-cli</a></strong> — CLI and MCP access to Ed Discussion for human, scripts, and AI agents. <em>(1 PR)</em></li>
 
@@ -67,7 +63,5 @@
   <li><strong><a href="https://github.com/bunizao/cli-kit-docs">bunizao/cli-kit-docs</a></strong> — Guides, command references, and MCP setup for Moodle, Ed Discussion, and OnTrack CLIs.</li>
 
   <li><strong><a href="https://github.com/bunizao/ontrack-mcp">bunizao/ontrack-mcp</a></strong> — MCP server for OnTrack (Doubtfire). Lives in ontrack-cli.</li>
-
-  <li><strong><a href="https://github.com/TuuHub/unicorn">TuuHub/unicorn</a></strong> — One creature that watches your whole campus. 🚧 WIP so... Stay tuned! <em>(1 PR)</em></li>
 </ul>
 <!-- RECENT_ACTIVITY:END -->
